@@ -1,3 +1,4 @@
+
 export default function Action() {
   return (
     <section className="py-16 md:py-12 px-6 md:px-20 bg-[#0B0F19]">
@@ -28,7 +29,7 @@ export default function Action() {
 
         <div className="flex justify-center relative w-full order-2 md:order-2 animate-fade-in" style={{ animationDelay: '0.3s' }}>
           <video
-            src="src/assets/Aivideo.mp4"
+            src="/videos/Aivideo.mp4"
             autoPlay
             loop
             muted
